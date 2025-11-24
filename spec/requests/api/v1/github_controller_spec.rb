@@ -38,7 +38,7 @@ RSpec.describe "Github Activity API", type: :request do
 
       it "returns 200 because service handles NotFound internally" do
         get "/api/v1/github/#{username}/activity"
-        
+
         expect(response).to have_http_status(:ok)
 
         body = JSON.parse(response.body)
